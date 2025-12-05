@@ -1,118 +1,138 @@
 <!DOCTYPE html>
 <html lang="cs">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tartaro</title>
+    <link rel="icon" href="./assets/img/d260d11eaa7db664eec5682e9919fa32.png" type="image/png">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
 
-<div class="layout">
+    <div class="layout">
 
-    <aside class="container-nav">
-        <div class="logo"></div>
+        <div class="mobile-header-fix">
+            <button id="hamburger" class="hamburger-menu">
+                <span class="burger-icon-container">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </span>
+                <span class="menu-text">MENU</span>
+            </button>
+        </div>
 
-        <nav>
-            <a href="./">Home</a>
-            <a href="./o-nas/index.html">O nás</a>
+        <aside class="container-nav">
+            <div class="logo"></div>
 
-            <div class="dropdown">
-                <a href="#" class="dropdown-toggle">Služby</a>
-                <div class="dropdown-content">
-                    <a href="./sluzby/malovani/index.html">Malování</a>
-                    <a href="./sluzby/tapetovani/index.html">Tapetování</a>
-                    <a href="./sluzby/omitky/index.html">Omítky</a>
-                    <a href="./sluzby/sterka/index.html">Dekorativní stěrky</a>
+            <nav>
+                <a href="./">Home</a>
+                <a href="./o-nas/">O nás</a>
+
+                <div class="dropdown">
+                    <a href="#" class="dropdown-toggle">Služby</a>
+                    <div class="dropdown-content">
+                        <a href="./sluzby/malovani/">Malování</a>
+                        <a href="./sluzby/tapetovani/">Tapetování</a>
+                        <a href="./sluzby/omitky/">Dekorativní omítky</a>
+                        <a href="./sluzby/sterka/">Dekorativní stěrky</a>
+                    </div>
                 </div>
-            </div>
 
-            <a href="./cenik/index.html">Ceník</a>
-            <a href="./reference/index.html">Reference</a>
-            <a href="./kontakt/index.html">Kontakt</a>
-        </nav>
-    </aside>
+                <a href="./cenik/">Ceník</a>
+                <a href="./reference/">Reference</a>
+                <a href="./kontakt/">Kontakt</a>
+            </nav>
+        </aside>
+        <main>
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>Profesionální malířské práce & dekorativní omítky</h1>
+                    <a href="./kontakt/" class="btn">Kontaktujte nás</a>
+                </div>
+            </section>
 
-
-    <main>
-        <section class="hero">
-            <div class="hero-content">
-                <h1>Profesionální malířské práce & dekorativní omítky</h1>
-                <a href="./kontakt/index.html" class="btn">Kontaktujte nás</a>
-            </div>
-        </section>
-
-        <section class="welcome">
-            <h2>Krásné stěny bez starostí</h2>
-            <p>V TARTARO věříme, že poctivá práce, smysl pro detail a osobní přístup dělají rozdíl. Od návrhu po finální úklid, postaráme se o vše.</p>
-            
-            <div class="pillars-grid">
-                <div class="pillar">
-                    <div class="pillar-icon-placeholder">✓</div>                     <h3>Řemeslná přesnost</h3>
-                    <p>Vždy hledáme řešení na míru, s důrazem na kvalitu a dlouhou životnost použitých materiálů.</p>
-                </div>
-                <div class="pillar">
-                    <div class="pillar-icon-placeholder">🧹</div>                     <h3>Čistě a spolehlivě</h3>
-                    <p>Zakrytí, ochrana majetku a profesionální úklid po dokončení prací jsou pro nás samozřejmostí.</p>
-                </div>
-                <div class="pillar">
-                    <div class="pillar-icon-placeholder">📞</div>                     <h3>Konzultace a férovost</h3>
-                    <p>Rádi vám poradíme s výběrem odstínu, struktury i technologie, vždy s transparentní cenou.</p>
-                </div>
-            </div>
-        </section>
-
-                <section class="container primary-services">
-            <h2>Naše klíčové služby</h2>
-            <div class="grid">
-                <a href="./sluzby/malovani/index.html" class="service-card">
-                    <div class="card-image-placeholder">Obrázek Malování</div>
-                    <div class="card-content">
-                        <h3>Malování</h3>
-                        <p>Oživení interiéru i exteriéru s výběrem z více než 1000 odstínů barev.</p>
+            <section class="welcome">
+                <div class="slogan">
+                    <h2>Krásné stěny bez starostí</h2>
+                    <p>V TARTARO věříme, že poctivá práce, smysl pro detail a osobní přístup dělají rozdíl. Od návrhu po
+                        finální úklid, postaráme se o vše.</p>
+                </div>
+                <div class="pillars-grid">
+                    <div class="pillar">
+                        <h3>Řemeslná přesnost</h3>
+                        <p>Vždy hledáme řešení na míru, s důrazem na kvalitu a dlouhou životnost použitých materiálů.
+                        </p>
                     </div>
-                </a>
-                <a href="./sluzby/sterka/index.html" class="service-card">
-                    <div class="card-image-placeholder">Obrázek Dekorativní stěrky</div>
-                    <div class="card-content">
-                        <h3>Dekorativní stěrky</h3>
-                        <p>Metalické efekty, Art Beton a benátské štuky s luxusním dojmem.</p>
+                    <div class="pillar">
+                        <h3>Čistě a spolehlivě</h3>
+                        <p>Zakrytí, ochrana majetku a profesionální úklid po dokončení prací jsou pro nás samozřejmostí.
+                        </p>
                     </div>
-                </a>
-                <a href="./sluzby/tapetovani/index.html" class="service-card">
-                    <div class="card-image-placeholder">Obrázek Tapetování</div>
-                    <div class="card-content">
-                        <h3>Tapetování</h3>
-                        <p>Profesionální aplikace vliesových, vinylových i designových tapet.</p>
+                    <div class="pillar">
+                        <h3>Konzultace a férovost</h3>
+                        <p>Rádi vám poradíme s výběrem odstínu, struktury i technologie, vždy s transparentní cenou.</p>
                     </div>
-                </a>
-                <a href="./sluzby/omitky/index.html" class="service-card">
-                    <div class="card-image-placeholder">Obrázek Omítky</div>
-                    <div class="card-content">
-                        <h3>Dekorativní omítky</h3>
-                        <p>Omítky Ottocento a Galaxy pro elegantní perleťovou či třpytivou strukturu.</p>
-                    </div>
-                </a>
-            </div>
-            <div class="text-center pt-40">
-                <a href="./reference/index.html" class="link-past">Prohlédnout naše reference →</a>
-            </div>
-        </section>
+                </div>
+            </section>
 
-                <section class="cta-banner">
-            <h2>Interiér na míru? Začněme projektem.</h2>
-            <a href="./kontakt/index.html" class="btn btn-secondary">Získejte nezávaznou nabídku</a>
-        </section>
+            <section class="primary-services">
+                <h2>Naše klíčové služby</h2>
+                <div class="services-grid">
 
-        <footer>© Tartaro 2025</footer>
-    </main>
+                    <a href="./sluzby/malovani/" class="service-card">
+                        <img src="assets/img/malovani.jpg" alt="Malířské práce">
+                        <div class="card-content">
+                            <h3>Malování</h3>
+                            <p>Oživení interiéru i exteriéru s výběrem z více než 1000 odstínů barev.</p>
+                        </div>
+                    </a>
+                    <a href="./sluzby/tapetovani/" class="service-card">
+                        <img src="assets/img/tapeta.jpg" alt="Tapetování">
+                        <div class="card-content">
+                            <h3>Tapetování</h3>
+                            <p>Profesionální aplikace vliesových, vinylových i designových tapet.</p>
+                        </div>
+                    </a>
+                    <a href="./sluzby/omitky/" class="service-card">
+                        <img src="assets/img/omitka.jpg" alt="Dekorativní omítky">
+                        <div class="card-content">
+                            <h3>Dekorativní omítky</h3>
+                            <p>Omítky Ottocento a Galaxy pro elegantní perleťovou či třpytivou strukturu.</p>
+                        </div>
+                    </a>
+                    <a href="./sluzby/sterka/" class="service-card">
+                        <img src="assets/img/sterka.jpg" alt="Dekorativní stěrky">
+                        <div class="card-content">
+                            <h3>Dekorativní stěrky</h3>
+                            <p>Metalické efekty, Art Beton a benátské štuky s luxusním dojmem.</p>
+                        </div>
+                    </a>
 
-</div>
+                </div>
+                <div class="text-center pt-40">
+                    <a href="./reference/" class="link-past">Prohlédnout naše reference →</a>
+                </div>
+            </section>
 
-<script src="assets/js/script.js"></script>
+            <section class="cta-banner">
+                <h2>Interiér na míru? Začněme projektem.</h2>
+                <a href="./kontakt/" class="btn btn-secondary">Získejte nezávaznou nabídku</a>
+            </section>
+
+            <footer>© Tartaro 2025</footer>
+        </main>
+
+    </div>
+
+    <script src="assets/js/script.js"></script>
 </body>
+
 </html>

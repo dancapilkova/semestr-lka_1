@@ -5,63 +5,98 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>O nás | Tartaro</title>
+    <link rel="icon" href="../assets/img/d260d11eaa7db664eec5682e9919fa32.png" type="image/png">
     <link rel="stylesheet" href="../assets/css/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
 
-<div class="layout">
+    <div class="layout">
 
-    <!-- SIDEBAR -->
-    <aside class="container-nav">
-        <div class="logo"></div>
+        <div class="mobile-header-fix">
+            <button id="hamburger" class="hamburger-menu">
+                <span class="burger-icon-container">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </span>
+                <span class="menu-text">MENU</span>
+            </button>
+        </div>
 
-        <nav>
-            <a href="../index.html">Home</a>
-            <a href="./index.html">O nás</a>
+        <aside class="container-nav">
+            <div class="logo"></div>
 
-            <!-- Same dropdown structure as homepage -->
-              <div class="dropdown">
-                <a href="#" class="dropdown-toggle">Služby</a>
-                <div class="dropdown-content">
-                    <a href="../sluzby/malovani/index.html">Malování</a>
-                    <a href="../sluzby/tapetovani/index.html">Tapetování</a>
-                    <a href="../sluzby/omitky/index.html">Omítky</a>
-                    <a href="../sluzby/sterka/index.html">Dekorativní stěrky</a>
+            <nav>
+                <a href="../">Home</a>
+                <a href="./">O nás</a>
+
+
+                <div class="dropdown">
+                    <a href="#" class="dropdown-toggle">Služby</a>
+                    <div class="dropdown-content">
+                        <a href="../sluzby/malovani/">Malování</a>
+                        <a href="../sluzby/tapetovani/">Tapetování</a>
+                        <a href="../sluzby/omitky/">Dekorativní omítky</a>
+                        <a href="../sluzby/sterka/">Dekorativní stěrky</a>
+                    </div>
                 </div>
+
+                <a href="../cenik/">Ceník</a>
+                <a href="../reference/">Reference</a>
+                <a href="../kontakt/">Kontakt</a>
+            </nav>
+        </aside>
+
+        <main>
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>O nás</h1>
                 </div>
+            </section>
 
-            <a href="../cenik/index.html">Ceník</a>
-            <a href="../reference/index.html">Reference</a>
-            <a href="../kontakt/index.html">Kontakt</a>
-        </nav>
-    </aside>
+            <section class="container welcome">
+                <div class="about-split">
 
-    <!-- MAIN CONTENT -->
-    <main>
-        <section class="hero">
-            <div class="hero-content">
-                <h1>O nás</h1>
-            </div>
-        </section>
+                    <div class="split-left">
+                        <h2 class="mission-quote">
+                            Více než 20 let zkušeností nás naučilo, že každý prostor je jedinečný.
+                        </h2>
+                        <p class="mission-text">
+                            Proto v TARTARO vždy hledáme řešení na míru – ať už jde o dekorativní omítku, malířské práce
+                            nebo kompletní úklid. Naší odměnou je radost zákazníků, když vidí výsledek.
+                        </p>
+                        <p class="mission-text philosophy-statement">
+                            Každý projekt bereme jako výzvu a příležitost vytvořit prostor přesně podle vašich představ.
+                            Ať už jde o moderní design nebo tradiční styl, vždy hledáme řešení, které se k vám bude
+                            hodit a budete se v něm cítit příjemně.
+                        </p>
+                        <a href="../reference/index.html" class="link-past">Prohlédnout reference →</a>
+                    </div>
 
-        <section class="container">
-            <p>
-                Jsme profesionální malířská firma Tartaro s dlouholetými zkušenostmi v oblasti výmalby interiérů i exteriérů.
-                Zakládáme si na kvalitním provedení, spolehlivosti a individuálním přístupu ke každému zákazníkovi.
-            </p>
-            <p>
-                Působíme v Praze a okolí, realizujeme zakázky pro byty, domy i komerční prostory.
-            </p>
-        </section>
+                    <div class="split-right">
+                        <img src="../assets/img/stena.jpg" alt="Stěna s metalickou stěrkou">
+                    </div>
 
-        <footer>© Tartaro 2025</footer>
-    </main>
+                </div>
+            </section>
 
-</div>
-<script src="../assets/js/script.js"></script>
+
+            <section class="cta-banner">
+                <h2>Interiér na míru? Začněme projektem.</h2>
+                <a href="../kontakt/index.html" class="btn btn-secondary">Domluvit nezávaznou schůzku</a>
+            </section>
+
+            <footer>© Tartaro 2025</footer>
+        </main>
+
+    </div>
+    <script src="../assets/js/script.js"></script>
 </body>
+
 </html>
